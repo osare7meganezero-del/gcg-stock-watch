@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:01:09.064676Z",
+  "generatedAt": "2026-11-29T10:14:50.188140Z",
   "note": "This probe only checks two representative cards from the actual automation network. It never promotes a probation shop automatically.",
   "shops": [
     {
@@ -85,7 +85,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://www.gun-happy.com/view/item/000000000408",
-          "bytes": 79307
+          "bytes": 79371
         }
       }
     },
@@ -113,7 +113,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://pao-onlineshop.com/view/category/GCG",
-          "bytes": 676703
+          "bytes": 677184
         },
         "beta": {
           "status": "not_configured",
@@ -160,7 +160,7 @@
           "status": "page_ok_sample_missing",
           "http": 200,
           "url": "https://torekanobankoku.com/collections/gd05-freedom-ascension",
-          "bytes": 627198
+          "bytes": 627932
         },
         "beta": {
           "status": "not_configured",
@@ -193,16 +193,12 @@
       "monitorStatus": "verified",
       "samples": {
         "lrpp": {
-          "status": "page_ok_sample_missing",
-          "http": 200,
-          "url": "https://www.hobbystation-single.jp/gc/product/list",
-          "bytes": 2138
+          "status": "request_error",
+          "reason": "ReadTimeout: HTTPSConnectionPool(host='www.hobbystation-single.jp', port=443): Read timed out. (read timeout=20)"
         },
         "beta": {
-          "status": "page_ok_sample_missing",
-          "http": 200,
-          "url": "https://www.hobbystation-single.jp/gc/product/list",
-          "bytes": 2138
+          "status": "request_error",
+          "reason": "ReadTimeout: HTTPSConnectionPool(host='www.hobbystation-single.jp', port=443): Read timed out. (read timeout=20)"
         }
       }
     },
@@ -230,7 +226,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://193tcg.com/products/list?category_id=2392",
-          "bytes": 1002295
+          "bytes": 1001056
         },
         "beta": {
           "status": "not_configured",
@@ -247,13 +243,13 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://tier-one.jp/view/item/000000016218",
-          "bytes": 120576
+          "bytes": 120678
         },
         "beta": {
           "status": "page_ok_sample_missing",
           "http": 200,
           "url": "https://tier-one.jp/view/category/gcg",
-          "bytes": 277979
+          "bytes": 278025
         }
       }
     },
@@ -360,13 +356,13 @@
           "status": "page_ok_sample_missing",
           "http": 200,
           "url": "https://gundam.fukufukutoreka.com/products/detail/2664",
-          "bytes": 99640
+          "bytes": 181619
         },
         "beta": {
           "status": "sample_found",
           "http": 200,
           "url": "https://gundam.fukufukutoreka.com/products/list?category_id=11",
-          "bytes": 227995
+          "bytes": 413517
         }
       }
     },
