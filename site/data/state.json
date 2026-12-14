@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "matcherVersion": "v1.14-ntc-winners-1",
-  "generatedAt": "2026-12-13T15:00:33.345343Z",
+  "generatedAt": "2026-12-14T05:38:11.032412Z",
   "scan": {
     "configuredShops": 15,
     "shopsReached": 10,
@@ -9,7 +9,7 @@
     "pagesRequested": 45,
     "intervalMinutes": 30,
     "freshHours": 6.0,
-    "lastAttemptAt": "2026-12-13T15:00:33.345343Z",
+    "lastAttemptAt": "2026-12-14T05:38:11.032412Z",
     "policy": "sequential; >= 4.0s between requests per shop; robots check; 403/429 circuit breaker; no visitor-triggered scraping; no purchase automation",
     "shops": [
       {
@@ -22,7 +22,7 @@
         "pagesOk": 14,
         "exactCards": 0,
         "error": null,
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "cardlabo",
@@ -34,7 +34,7 @@
         "pagesOk": 6,
         "exactCards": 25,
         "error": null,
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "amenity",
@@ -46,7 +46,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "disabled in config",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "fullcomp",
@@ -58,7 +58,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "robots.txt blocks configured catalog URL",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "gunhappy",
@@ -70,7 +70,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "robots.txt blocks configured catalog URL",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "projectcore",
@@ -82,7 +82,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "disabled in config",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "pao",
@@ -94,7 +94,7 @@
         "pagesOk": 2,
         "exactCards": 1,
         "error": null,
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "spiral",
@@ -106,7 +106,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "disabled in config",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "cardmax",
@@ -118,7 +118,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "disabled in config",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "bankoku",
@@ -130,7 +130,7 @@
         "pagesOk": 2,
         "exactCards": 0,
         "error": null,
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "mercard",
@@ -142,7 +142,7 @@
         "pagesOk": 4,
         "exactCards": 8,
         "error": null,
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "hobbystation",
@@ -154,7 +154,7 @@
         "pagesOk": 1,
         "exactCards": 0,
         "error": null,
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "advantage",
@@ -166,7 +166,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "disabled in config",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "193net",
@@ -178,7 +178,7 @@
         "pagesOk": 1,
         "exactCards": 0,
         "error": null,
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "tierone",
@@ -190,7 +190,7 @@
         "pagesOk": 6,
         "exactCards": 29,
         "error": null,
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "mintmall",
@@ -202,7 +202,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "disabled in config",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "cardland",
@@ -214,7 +214,7 @@
         "pagesOk": 7,
         "exactCards": 31,
         "error": null,
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "dorasuta",
@@ -226,7 +226,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "robots HTTP 403",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "playze",
@@ -238,7 +238,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "disabled in config",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "cardkingdom",
@@ -250,7 +250,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "disabled in config",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "torekaoh",
@@ -262,7 +262,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "disabled in config",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "fukufuku",
@@ -274,7 +274,7 @@
         "pagesOk": 2,
         "exactCards": 18,
         "error": null,
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "manzokuya",
@@ -286,7 +286,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "disabled in config",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "dmmmyca",
@@ -298,7 +298,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "disabled in config",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "yuyutei",
@@ -310,7 +310,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "robots HTTP 403",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       },
       {
         "id": "torecolo",
@@ -322,7 +322,7 @@
         "pagesOk": 0,
         "exactCards": 0,
         "error": "robots HTTP 406; safety stop",
-        "checkedAt": "2026-12-13T15:00:33.345343Z"
+        "checkedAt": "2026-12-14T05:38:11.032412Z"
       }
     ]
   },
@@ -331,7 +331,7 @@
       "id": "LRpp-GD01-001",
       "status": "green",
       "availability": "in_stock",
-      "price": 69000,
+      "price": 58000,
       "shop": "福福トレカ ガンダムカード専門店",
       "shopCount": 2,
       "productUrl": "https://gundam.fukufukutoreka.com/products/detail/211",
@@ -341,7 +341,7 @@
           "id": "fukufuku",
           "name": "福福トレカ ガンダムカード専門店",
           "url": "https://gundam.fukufukutoreka.com/products/detail/211",
-          "price": 69000,
+          "price": 58000,
           "stock": 1
         },
         {
@@ -355,13 +355,13 @@
       "outOfStockConfirmations": 2,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "LRpp-GD01-067",
       "status": "green",
       "availability": "in_stock",
-      "price": 34000,
+      "price": 32000,
       "shop": "福福トレカ ガンダムカード専門店",
       "shopCount": 2,
       "productUrl": "https://gundam.fukufukutoreka.com/products/detail/291",
@@ -371,7 +371,7 @@
           "id": "fukufuku",
           "name": "福福トレカ ガンダムカード専門店",
           "url": "https://gundam.fukufukutoreka.com/products/detail/291",
-          "price": 34000,
+          "price": 32000,
           "stock": 1
         },
         {
@@ -385,13 +385,13 @@
       "outOfStockConfirmations": 2,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "LRpp-GD02-038",
       "status": "green",
       "availability": "in_stock",
-      "price": 29000,
+      "price": 26000,
       "shop": "福福トレカ ガンダムカード専門店",
       "shopCount": 2,
       "productUrl": "https://gundam.fukufukutoreka.com/products/detail/783",
@@ -401,7 +401,7 @@
           "id": "fukufuku",
           "name": "福福トレカ ガンダムカード専門店",
           "url": "https://gundam.fukufukutoreka.com/products/detail/783",
-          "price": 29000,
+          "price": 26000,
           "stock": 1
         },
         {
@@ -415,30 +415,30 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "LRpp-GD02-054",
       "status": "green",
       "availability": "in_stock",
-      "price": 47800,
-      "shop": "Tier One",
+      "price": 45000,
+      "shop": "福福トレカ ガンダムカード専門店",
       "shopCount": 3,
-      "productUrl": "https://tier-one.jp/view/item/000000012985?category_page_id=gcg",
+      "productUrl": "https://gundam.fukufukutoreka.com/products/detail/784",
       "lastProductUrl": null,
       "inventories": [
+        {
+          "id": "fukufuku",
+          "name": "福福トレカ ガンダムカード専門店",
+          "url": "https://gundam.fukufukutoreka.com/products/detail/784",
+          "price": 45000,
+          "stock": 1
+        },
         {
           "id": "tierone",
           "name": "Tier One",
           "url": "https://tier-one.jp/view/item/000000012985?category_page_id=gcg",
           "price": 47800,
-          "stock": 1
-        },
-        {
-          "id": "fukufuku",
-          "name": "福福トレカ ガンダムカード専門店",
-          "url": "https://gundam.fukufukutoreka.com/products/detail/784",
-          "price": 48000,
           "stock": 1
         },
         {
@@ -452,31 +452,31 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "LRpp-GD03-017",
       "status": "green",
       "availability": "in_stock",
-      "price": 25000,
-      "shop": "通販のPAO",
+      "price": 24000,
+      "shop": "福福トレカ ガンダムカード専門店",
       "shopCount": 4,
-      "productUrl": "https://pao-onlineshop.com/view/item/000000119239?category_page_id=GCG",
+      "productUrl": "https://gundam.fukufukutoreka.com/products/detail/1276",
       "lastProductUrl": null,
       "inventories": [
+        {
+          "id": "fukufuku",
+          "name": "福福トレカ ガンダムカード専門店",
+          "url": "https://gundam.fukufukutoreka.com/products/detail/1276",
+          "price": 24000,
+          "stock": 1
+        },
         {
           "id": "pao",
           "name": "通販のPAO",
           "url": "https://pao-onlineshop.com/view/item/000000119239?category_page_id=GCG",
           "price": 25000,
           "stock": 2
-        },
-        {
-          "id": "fukufuku",
-          "name": "福福トレカ ガンダムカード専門店",
-          "url": "https://gundam.fukufukutoreka.com/products/detail/1276",
-          "price": 26000,
-          "stock": 1
         },
         {
           "id": "tierone",
@@ -496,37 +496,37 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "LRpp-GD03-035",
       "status": "green",
       "availability": "in_stock",
-      "price": 37800,
-      "shop": "Tier One",
+      "price": 28000,
+      "shop": "福福トレカ ガンダムカード専門店",
       "shopCount": 2,
-      "productUrl": "https://tier-one.jp/view/item/000000013973?category_page_id=gcg",
+      "productUrl": "https://gundam.fukufukutoreka.com/products/detail/1275",
       "lastProductUrl": "https://www.c-labo-online.jp/product-list/3295/0/photo?Submit=1&num=120&sort=price-desc",
       "inventories": [
+        {
+          "id": "fukufuku",
+          "name": "福福トレカ ガンダムカード専門店",
+          "url": "https://gundam.fukufukutoreka.com/products/detail/1275",
+          "price": 28000,
+          "stock": 1
+        },
         {
           "id": "tierone",
           "name": "Tier One",
           "url": "https://tier-one.jp/view/item/000000013973?category_page_id=gcg",
           "price": 37800,
           "stock": 2
-        },
-        {
-          "id": "fukufuku",
-          "name": "福福トレカ ガンダムカード専門店",
-          "url": "https://gundam.fukufukutoreka.com/products/detail/1275",
-          "price": 38000,
-          "stock": 1
         }
       ],
       "outOfStockConfirmations": 2,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "LRpp-GD04-017",
@@ -549,7 +549,7 @@
       "outOfStockConfirmations": 2,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "LRpp-GD04-050",
@@ -579,7 +579,7 @@
       "outOfStockConfirmations": 2,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "LRpp-GD05-002",
@@ -616,7 +616,7 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "LRpp-GD05-017",
@@ -646,7 +646,7 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "LRpp-GD05-033",
@@ -669,13 +669,13 @@
       "outOfStockConfirmations": 2,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "LRpp-GD05-049",
       "status": "green",
       "availability": "in_stock",
-      "price": 55000,
+      "price": 58000,
       "shop": "福福トレカ ガンダムカード専門店",
       "shopCount": 2,
       "productUrl": "https://gundam.fukufukutoreka.com/products/detail/2731",
@@ -685,7 +685,7 @@
           "id": "fukufuku",
           "name": "福福トレカ ガンダムカード専門店",
           "url": "https://gundam.fukufukutoreka.com/products/detail/2731",
-          "price": 55000,
+          "price": 58000,
           "stock": 1
         },
         {
@@ -699,7 +699,7 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "LRpp-GD05-067",
@@ -722,7 +722,7 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "NTC25M1-GD01-067",
@@ -752,7 +752,7 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "NTC25M2-GD02-069",
@@ -782,7 +782,7 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "NTC25M3-GD02-036",
@@ -805,7 +805,7 @@
       "outOfStockConfirmations": 2,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "NTC26M1-GD01-065",
@@ -820,7 +820,7 @@
       "outOfStockConfirmations": 3,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "NTC26M2-ST07-005",
@@ -843,7 +843,7 @@
       "outOfStockConfirmations": 2,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "NTC26M3-GD03-050",
@@ -873,7 +873,7 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "NTC26M4-GD04-066",
@@ -903,7 +903,7 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "βbeta-ST01-001",
@@ -926,7 +926,7 @@
       "outOfStockConfirmations": 3,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "βbeta-ST01-011",
@@ -949,7 +949,7 @@
       "outOfStockConfirmations": 3,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "βbeta-ST02-001",
@@ -972,7 +972,7 @@
       "outOfStockConfirmations": 3,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "βbeta-ST03-011",
@@ -1002,7 +1002,7 @@
       "outOfStockConfirmations": 2,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "βbeta-ST04-001",
@@ -1046,7 +1046,7 @@
       "outOfStockConfirmations": 0,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "βbeta-GD01-004",
@@ -1069,7 +1069,7 @@
       "outOfStockConfirmations": 3,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "βbeta-GD01-026",
@@ -1099,7 +1099,7 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "βbeta-GD01-070",
@@ -1114,7 +1114,7 @@
       "outOfStockConfirmations": 4,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "βbeta-GD01-088",
@@ -1144,7 +1144,7 @@
       "outOfStockConfirmations": 1,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "βbeta-GD01-100",
@@ -1167,7 +1167,7 @@
       "outOfStockConfirmations": 3,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "βbeta-GD01-107",
@@ -1190,7 +1190,7 @@
       "outOfStockConfirmations": 2,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     },
     {
       "id": "βbeta-GD01-118",
@@ -1213,7 +1213,7 @@
       "outOfStockConfirmations": 3,
       "scanConfidence": "exact",
       "scanError": null,
-      "checkedAt": "2026-12-13T15:00:33.345343Z"
+      "checkedAt": "2026-12-14T05:38:11.032412Z"
     }
   ]
 }
