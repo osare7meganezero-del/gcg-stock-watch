@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:11:36.666683Z",
+  "generatedAt": "2026-12-20T05:20:47.029935Z",
   "note": "This probe only checks two representative cards from the actual automation network. It never promotes a probation shop automatically.",
   "shops": [
     {
@@ -64,7 +64,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://shopping.fullcomp.jp/products/pdijzo44bp6g?variant=43055565963358",
-          "bytes": 264907
+          "bytes": 264910
         },
         "beta": {
           "status": "not_configured",
@@ -85,7 +85,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://www.gun-happy.com/view/item/000000000408",
-          "bytes": 70161
+          "bytes": 70155
         }
       }
     },
@@ -113,7 +113,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://pao-onlineshop.com/view/category/GCG",
-          "bytes": 685374
+          "bytes": 686032
         },
         "beta": {
           "status": "not_configured",
@@ -160,7 +160,7 @@
           "status": "page_ok_sample_missing",
           "http": 200,
           "url": "https://torekanobankoku.com/collections/gd05-freedom-ascension",
-          "bytes": 653510
+          "bytes": 654858
         },
         "beta": {
           "status": "not_configured",
@@ -177,7 +177,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://www.mercardgundam.jp/product/2483",
-          "bytes": 149902
+          "bytes": 149900
         },
         "beta": {
           "status": "page_ok_sample_missing",
@@ -247,13 +247,13 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://tier-one.jp/view/item/000000016218",
-          "bytes": 120509
+          "bytes": 120525
         },
         "beta": {
           "status": "page_ok_sample_missing",
           "http": 200,
           "url": "https://tier-one.jp/view/category/gcg",
-          "bytes": 283493
+          "bytes": 283491
         }
       }
     },
@@ -360,7 +360,7 @@
           "status": "page_ok_sample_missing",
           "http": 200,
           "url": "https://gundam.fukufukutoreka.com/products/detail/2664",
-          "bytes": 186073
+          "bytes": 186122
         },
         "beta": {
           "status": "sample_found",
