@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:21:04.977267Z",
+  "generatedAt": "2026-12-24T14:58:46.228184Z",
   "note": "This probe only checks two representative cards from the actual automation network. It never promotes a probation shop automatically.",
   "shops": [
     {
@@ -30,7 +30,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://www.c-labo-online.jp/product-list/3453/0/photo?Submit=1&num=120&sort=price-desc",
-          "bytes": 2098669
+          "bytes": 2097046
         },
         "beta": {
           "status": "sample_found",
@@ -85,7 +85,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://www.gun-happy.com/view/item/000000000408",
-          "bytes": 70159
+          "bytes": 70243
         }
       }
     },
@@ -113,7 +113,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://pao-onlineshop.com/view/category/GCG",
-          "bytes": 697578
+          "bytes": 697592
         },
         "beta": {
           "status": "not_configured",
@@ -226,7 +226,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://193tcg.com/products/list?category_id=2392",
-          "bytes": 1005412
+          "bytes": 1005488
         },
         "beta": {
           "status": "not_configured",
@@ -243,13 +243,13 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://tier-one.jp/view/item/000000016218",
-          "bytes": 121869
+          "bytes": 121861
         },
         "beta": {
           "status": "page_ok_sample_missing",
           "http": 200,
           "url": "https://tier-one.jp/view/category/gcg",
-          "bytes": 284775
+          "bytes": 284861
         }
       }
     },
@@ -362,7 +362,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://gundam.fukufukutoreka.com/products/list?category_id=11",
-          "bytes": 233107
+          "bytes": 319026
         }
       }
     },
