@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:21:43.281085Z",
+  "generatedAt": "2026-12-29T20:14:44.559248Z",
   "note": "This probe only checks two representative cards from the actual automation network. It never promotes a probation shop automatically.",
   "shops": [
     {
@@ -64,7 +64,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://shopping.fullcomp.jp/products/pdijzo44bp6g?variant=43055565963358",
-          "bytes": 269749
+          "bytes": 268406
         },
         "beta": {
           "status": "not_configured",
@@ -85,7 +85,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://www.gun-happy.com/view/item/000000000408",
-          "bytes": 70493
+          "bytes": 70469
         }
       }
     },
@@ -113,7 +113,7 @@
           "status": "page_ok_sample_missing",
           "http": 200,
           "url": "https://pao-onlineshop.com/view/category/GCG",
-          "bytes": 692048
+          "bytes": 691193
         },
         "beta": {
           "status": "not_configured",
@@ -160,7 +160,7 @@
           "status": "page_ok_sample_missing",
           "http": 200,
           "url": "https://torekanobankoku.com/collections/gd05-freedom-ascension",
-          "bytes": 665658
+          "bytes": 665661
         },
         "beta": {
           "status": "not_configured",
@@ -193,12 +193,16 @@
       "monitorStatus": "verified",
       "samples": {
         "lrpp": {
-          "status": "robots_hold",
-          "reason": "robots HTTP 403"
+          "status": "page_ok_sample_missing",
+          "http": 200,
+          "url": "https://www.hobbystation-single.jp/gc/product/list",
+          "bytes": 2138
         },
         "beta": {
-          "status": "robots_hold",
-          "reason": "robots HTTP 403"
+          "status": "page_ok_sample_missing",
+          "http": 200,
+          "url": "https://www.hobbystation-single.jp/gc/product/list",
+          "bytes": 2138
         }
       }
     },
@@ -226,7 +230,7 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://193tcg.com/products/list?category_id=2392",
-          "bytes": 1006674
+          "bytes": 1006730
         },
         "beta": {
           "status": "not_configured",
@@ -243,13 +247,13 @@
           "status": "sample_found",
           "http": 200,
           "url": "https://tier-one.jp/view/item/000000016218",
-          "bytes": 123113
+          "bytes": 123213
         },
         "beta": {
           "status": "page_ok_sample_missing",
           "http": 200,
           "url": "https://tier-one.jp/view/category/gcg",
-          "bytes": 286953
+          "bytes": 286929
         }
       }
     },
@@ -356,13 +360,13 @@
           "status": "page_ok_sample_missing",
           "http": 200,
           "url": "https://gundam.fukufukutoreka.com/products/detail/2664",
-          "bytes": 98997
+          "bytes": 98998
         },
         "beta": {
           "status": "sample_found",
           "http": 200,
           "url": "https://gundam.fukufukutoreka.com/products/list?category_id=11",
-          "bytes": 319022
+          "bytes": 319117
         }
       }
     },
